@@ -31,6 +31,8 @@ This project is designed as an **educational reference** for developers learning
 https://github.com/user-attachments/assets/4887efa7-0cb7-4d6f-8044-ba7166846092
 
 ## 📂 Project Structure
+
+```bash
 lib/
  └── src/
      ├── app_theme.dart         # Material 3 theme setup
